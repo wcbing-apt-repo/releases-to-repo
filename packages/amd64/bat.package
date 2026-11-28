@@ -1,17 +1,17 @@
 Package: bat
 Architecture: amd64
-Version: 0.26.1
+Version: 0.27.0
 Priority: optional
 Section: utils
 Maintainer: David Peter <mail@david-peter.de>
 Provides: bat
 Conflicts: bat-musl
-Filename: https://github.com/sharkdp/bat/releases/download/v0.26.1/bat_0.26.1_amd64.deb
-Size: 3037592
-MD5sum: 03b9305cca73527a683c5bb6c67a9788
-SHA1: a83665d81c2ff50c2fa5018e2543be67b67ece9f
-SHA256: ad59954aa1540e526f97267f60557ea5ef4c7dcf91a0811254134537cb353a3c
-SHA512: 5f06cfc449ed997bab071c0fe9e75057ef37b76cd6a876351f142b1977b7f22f41b1711ecc0e9cf84ff32a9c268d4d6a5b0af99d2be7c9bb55e7bbeda9266388
+Filename: https://github.com/sharkdp/bat/releases/download/v0.27.0/bat_0.27.0_amd64.deb
+Size: 3323424
+MD5sum: 26ce2c8fe497a49a276acffcb55bf609
+SHA1: fa047375768545c3353ebd48c9bc761e53a68c79
+SHA256: cbcdec9f7a1fa051a2ff931a6db3219cc714717eb0b316368baecda34df824ab
+SHA512: 3d9ccad35c799c0bbab6f4f100c3c36bf1d17fa8e7ecdb92d66bd5f8e1d03a22479a960e12313a22b867ea1dc3a75b60cafbaef10398c6fbd88d4f6ecf5bb044
 Homepage: https://github.com/sharkdp/bat
 Description: cat(1) clone with wings.
   A cat(1) clone with syntax highlighting and Git integration.
