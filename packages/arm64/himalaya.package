@@ -1,16 +1,16 @@
 Package: himalaya
 Architecture: arm64
-Version: 2.2.1+1
+Version: 3.0.0+1
 Priority: optional
 Section: mail
 Maintainer: wcbing <i@wcbing.top>
-Installed-Size: 16668
-Filename: https://github.com/wcbing-deb-packager/himalaya-debs/releases/download/v2.2.1/himalaya_2.2.1+1_arm64.deb
-Size: 4571896
-MD5sum: 3ef0a78d61d4742cbdf6e8a81df8de0c
-SHA1: 80beb7c5722dd67742f74051b763af60b300ac69
-SHA256: 7abcee0547ac9ef9413b0e1fe23453632a3244bfbbe577e31435f8d85a0fcaac
-SHA512: 48849767dbef746e3f343216ede365cafd4e42cdcf288b9ad70e4b69072dc254fbd9083fabf9c96b1e50c33c86ed05c08c0a4bb873e4011bca8f4c676fdb79fe
+Installed-Size: 23584
+Filename: https://github.com/wcbing-deb-packager/himalaya-debs/releases/download/v3.0.0/himalaya_3.0.0+1_arm64.deb
+Size: 6197984
+MD5sum: fed7d0fe8ad8467f9a5cb083832e7236
+SHA1: eb1d561366d84248cf5c498af97726a62ae8f3ca
+SHA256: 2035fb1a0904a0dfeb3d66663e7fdf319c0da6956c36e78fa95ac938d2e539dd
+SHA512: e3ca6b3dc653c3fc99fa0c0355b2749fcc31b88c0d046dc375aa80e928b6b06ee2e8ec2c1baf61eac7b933dc9c7eff146050bd02b6d246e31fe47515dcf404fa
 Homepage: https://github.com/pimalaya/himalaya
 Description: CLI to manage emails, based on email-lib
 
