@@ -275,7 +275,7 @@
             "arm64": "irori_{version}_arm64.deb"
         }
     },
-        "irori-sign-in": {
+    "irori-sign-in": {
         "repo": "Irori-app/irori",
         "file_list": {
             "amd64": "irori-sign-in_{version}_amd64.deb",
