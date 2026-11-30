@@ -1,17 +1,17 @@
 Package: dbeaver-ce
 Architecture: amd64
-Version: 26.2.5.2
+Version: 26.3.0
 Priority: extra
 Section: devel
 Maintainer: DBeaver Corp <support@dbeaver.com>
-Installed-Size: 209169
+Installed-Size: 210842
 Replaces: dbeaver-ce
-Filename: https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-linux-x86_64.deb
-Size: 129019774
-MD5sum: 354242fe20d0e6a8792e8e48ae94f591
-SHA1: 3ad133c4c37a0b1887ffd449fad71fb0327b7f62
-SHA256: dce178c94dc6f34adf226c708e4e612d5880f89c74b0c6e88c7ef63c979982ac
-SHA512: f1f6e742e57af43be3125a5a517299104283661dd7282f5165123fdd6cabbec5df2afa4376b9ff7ccff9a105b4b1db14c012ac4b54e10611e7e4b11880506fc4
+Filename: https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-linux-x86_64.deb
+Size: 130474918
+MD5sum: cda7abbc54951e6e710d589a44b8a6e6
+SHA1: ddbc4132f1d304387b6fe6620070a1ac0e90cef9
+SHA256: cfc1a3b7d62ecf98c1d5e270c7d0d7c68bded7576eeb3ad11a8aad23bf242189
+SHA512: faf2ed5a9dd13467178cbb871b6b89e2d54c4311eca39af4a6ac25883731b7af8d81bbba5d839fdc7714837b309c284b2e7195332b8559966df74f38d9c3d778
 Homepage: https://dbeaver.io/
 Description: DBeaver Community
  Universal Database Manager and SQL Client
