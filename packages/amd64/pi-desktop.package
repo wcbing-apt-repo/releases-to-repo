@@ -1,0 +1,21 @@
+Package: pi-desktop
+Architecture: amd64
+Version: 0.23.0
+Priority: optional
+Section: default
+Maintainer: vastsa <hhxk666@gmail.com>
+Installed-Size: 423200
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: https://github.com/vastsa/PI-Desktop/releases/download/v0.23.0/pi-desktop_0.23.0_amd64.deb
+Size: 122749056
+MD5sum: 3541785c821b241c09b092a37c37b768
+SHA1: 861bc25506b84517c96bb62eedcec060541312b6
+SHA256: faf557efa96f00957c97faf87d4208f8e8c8ced04ff9987b00045af108fb00ac
+SHA512: 3306a0f91ffdcd025c7d4f137fbf0385bdfd683fbd8b21201aef4417aa760f3e6e4daac62279724093722e29422a24683807620c6340ce6a7737c59f0a3511df
+Homepage: https://github.com/vastsa/PI-Desktop
+Description: 
+  PI-Desktop Electron application
+License: unknown
+Vendor: vastsa <hhxk666@gmail.com>
+
