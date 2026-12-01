@@ -446,6 +446,13 @@
             "amd64": "peazip_{releases_tag}.LINUX.GTK2-1_amd64.deb"
         }
     },
+    "pi-desktop": {
+        "repo": "vastsa/PI-Desktop",
+        "file_list": {
+            "amd64": "pi-desktop_{version}_amd64.deb",
+            "arm64": "pi-desktop_{version}_arm64.deb"
+        }
+    },
     "powershell": {
         "repo": "PowerShell/PowerShell",
         "file_list": {

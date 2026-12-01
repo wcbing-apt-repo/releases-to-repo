@@ -87,6 +87,7 @@ sudo apt update
 | pandoc | [Pandoc](https://github.com/jgm/pandoc) | ✅ | ✅ |
 | pdfsam-basic | [PDFsam Basic](https://github.com/torakiki/pdfsam) | ✅ | |
 | peazip | [PeaZip](https://github.com/peazip/PeaZip) | ✅ | |
+| pi-desktop | [PI-Desktop](https://github.com/vastsa/PI-Desktop) | ✅ | ✅ |
 | powershell | [PowerShell](https://github.com/PowerShell/PowerShell) | ✅ | |
 | rayburst | [Rayburst](https://github.com/AnInsomniacy/rayburst) | ✅ | ✅ |
 | rclone | [Rclone](https://github.com/rclone/rclone) | ✅ | ✅ |
