@@ -268,6 +268,20 @@
             "arm64": "hugo_extended_{version}_linux-arm64.deb"
         }
     },
+    "irori": {
+        "repo": "irori-app/irori",
+        "file_list": {
+            "amd64": "irori_{version}_amd64.deb",
+            "arm64": "irori_{version}_arm64.deb"
+        }
+    },
+    "irori-sign-in": {
+        "repo": "irori-app/irori",
+        "file_list": {
+            "amd64": "irori-sign-in_{version}_amd64.deb",
+            "arm64": "irori-sign-in_{version}_arm64.deb"
+        }
+    },
     "joplin": {
         "repo": "laurent22/joplin",
         "file_list": {
