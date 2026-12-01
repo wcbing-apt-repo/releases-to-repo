@@ -62,7 +62,7 @@ sudo apt update
 | himalaya | [Himalaya](https://github.com/wcbing-deb-packager/himalaya-debs)* | ✅ | ✅ |
 | hoppscotch | [Hoppscotch](https://github.com/hoppscotch/releases) | ✅ | |
 | hugo | [hugo](https://github.com/gohugoio/hugo) | ✅ | ✅ |
-| irori | [irori](https://github.com/Irori-app/irori) | ✅ | ✅ |
+| irori | [Irori](https://github.com/irori-app/irori) | ✅ | ✅ |
 | joplin | [Joplin](https://github.com/laurent22/joplin) | ✅ | |
 | kazumi | [Kazumi](https://github.com/Predidit/Kazumi) | ✅ | ✅ |
 | koodo-reader | [Koodo Reader](https://github.com/koodo-reader/koodo-reader) | ✅ | ✅ |
