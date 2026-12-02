@@ -1,16 +1,16 @@
 Package: neovim
 Architecture: amd64
-Version: 0.13.0
+Version: 0.12.7
 Priority: optional
 Section: devel
 Maintainer: Neovim.io
-Installed-Size: 32402
+Installed-Size: 31657
 Depends: libc6 (>= 2.17)
-Filename: https://github.com/neovim/neovim-releases/releases/download/v0.12.5/nvim-linux-x86_64.deb
-Size: 9578264
-MD5sum: f64b29f070d2df6069400a73a5425afe
-SHA1: cb03487d89635dfb0ed03ad3b03bd02e31f511be
-SHA256: 9b2234c44ba431bfb4c752e27a4dc2b79b485fa3dc69c769ea322efcf9faea7b
-SHA512: dac6099e54fd0ebe957da54c6b554e2f0c423b3caf035e969022bd43504096e1908cd1216c326c46be9d596b8c5520ae60f11f03536dda5432bf1c111c5fc147
+Filename: https://github.com/neovim/neovim-releases/releases/download/v0.12.7/nvim-linux-x86_64.deb
+Size: 9354680
+MD5sum: 18387be452085f49eed557f6f5eef356
+SHA1: cfb8fd0a72f917a858e36dff320cce8e7f0c6acb
+SHA256: f51f62dc5eec976dedd751dcfdde443e96fe9630971cf59f752f89fadae3c374
+SHA512: 144c8a6df09806ce1a9fcc982387ab8f845ac371cfc94fc233255ea6b179427dfd015cef66db9b3d427326901a4440cabf35748b66ddf8c8e8abb572abc7ee65
 Description: Vim-fork focused on extensibility and usability.
 

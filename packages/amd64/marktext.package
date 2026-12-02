@@ -1,18 +1,18 @@
 Package: marktext
 Architecture: amd64
-Version: 0.23.0
+Version: 0.24.0
 Priority: optional
 Section: default
 Maintainer: MarkText Contributors
-Installed-Size: 450777
+Installed-Size: 456957
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libasound2t64 | libasound2, libgbm1
 Recommends: libappindicator3-1
-Filename: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-0.23.0.deb
-Size: 126657272
-MD5sum: bb8693f13cf1b76edd96be010cc0f854
-SHA1: 2a01be5eecc764b15aaa3316e8e36a1e04b8aa90
-SHA256: 08ca17b684668b0c5ef927b81ace69b2ba420e2e89a3fd7a9f192bab7443807d
-SHA512: 9011f2fbf6c96d12d222c21d681aef96facc6cc7a45726d81477d7ab3b6e5f9bed3e815e0e451f6f39e37de6329dcd2e7afe5f32dea1ba072c1235cd8866209a
+Filename: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.deb
+Size: 139357244
+MD5sum: dc584985c7472f53956411cbc7be424a
+SHA1: f770e2a884c49866684d48b89dc4600e920fbadf
+SHA256: 3c668b582bc5f18686bf9b47879f3b3e93a41c5e154fb35e00ac85c4c68137ed
+SHA512: eac37f0d5d34eb8d39fb48bcaa982a28615601079836ed0b09ab89b2fa8ccd01a763cdffad68fdba1f53ffdda3060be659c0b2414689429c1342ca178cb6c50b
 Homepage: https://github.com/marktext/marktext
 Description: 
   A simple and elegant open-source markdown editor that focused on speed and usability.

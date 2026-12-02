@@ -1,19 +1,20 @@
-Package: musicfree
+Package: musicfree-desktop
 Architecture: amd64
-Version: 0.0.8
+Version: 1.0.0
 Priority: optional
-Section: utils
-Maintainer: 猫头猫 <lhx_xjtu@163.com>
-Installed-Size: 272778
-Depends: libgtk-3-0, libnotify4, libnss3, libxtst6, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs-bin
-Recommends: pulseaudio | libasound2
-Suggests: gir1.2-gnomekeyring-1.0, libgnome-keyring0, lsb-release
-Filename: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v0.0.8/MusicFree-0.0.8-linux-amd64.deb
-Size: 82971220
-MD5sum: fb678c2d7e5d07f7ff05d76ee381974e
-SHA1: a40ec8a6808afd9effd700e5b03d7b9739478255
-SHA256: fb5a5c9307d76056870ec8b51a7213cbae0f1a3a5c25a9af84bf5c81e98aec7d
-SHA512: b44ae58d6988f14a7548eb5f05e98284a523e4604f551ef1bbe7afb464518766ec5e0d14177932b57cec6bea2e1e475d28f380bc83dcb2a4e9f21f4ae16f3e2a
-Description: 一个插件化的音乐播放器
- 一个插件化的音乐播放器
+Section: sound
+Maintainer: maotoumao <lhx_xjtu@163.com>
+Installed-Size: 295526
+Depends: libgtk-3-0, libnotify4, libnss3, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, libsecret-1-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs
+Recommends: libasound2t64 | libasound2 | pulseaudio
+Suggests: gnome-keyring, lsb-release
+Filename: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-linux-amd64.deb
+Size: 97691216
+MD5sum: 25d493751adff7f0be55d39fb8d4a9d5
+SHA1: 763b190f2cdcad94ded78bd1816a9e01ac323b9e
+SHA256: e863d8dee8c043a34da3d9a14ea26e1ad85d5ee54fa5679909ba33b1aacb1d27
+SHA512: ec3dc8ed7f0cbbf8a54b536626c730fcac8f7e774986f35a67803b28bfd36435bb148932c43710ce478e6304cfc4e0da2a0aabc3b396db7084690a352ba40bff
+Homepage: https://musicfree.catcat.work
+Description: A plugin-based music player
+ MusicFree 是一个插件化的音乐播放器。A plugin-based music player.
 

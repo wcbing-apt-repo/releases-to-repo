@@ -1,16 +1,16 @@
 Package: tinygo
 Architecture: arm64
-Version: 0.44.0
+Version: 0.45.0
 Priority: optional
 Section: default
 Maintainer: @tinygo-org
-Installed-Size: 1233236
-Filename: https://github.com/tinygo-org/tinygo/releases/download/v0.44.0/tinygo_0.44.0_arm64.deb
-Size: 180536890
-MD5sum: 0979a94334bede2f0054baa93e2db63e
-SHA1: d5c4ac8aed00b4f4e92740655d463bc28779e86e
-SHA256: c2addff1430c7066fc11900e93ee8d6dd14fce343a7b0e1d72da0509a58766ff
-SHA512: 433380e187ff352909b11818d1029347b2ebf4a053b1c513616fe4cba1f2c632c92c7982ee4d91493f349568c5a495acc7a4cc8e82fdc52449ea547eb4149358
+Installed-Size: 1235064
+Filename: https://github.com/tinygo-org/tinygo/releases/download/v0.45.0/tinygo_0.45.0_arm64.deb
+Size: 181146790
+MD5sum: a6b0698813638449cb4278d346c43755
+SHA1: 5dd6925dbfbd352f43a0f325762699547cc1995f
+SHA256: 671981f0ddd2f3a26fc5797aa1d6dd7c427e790eece56d5a9bb6d0ea5f96a4c0
+SHA512: 82e68e4b9b2e2e8d44bf2b8f688036b3e1ffcdd5c846f50204e6f6e8628205daca06bc40e31c2e0843465f694dddeeca390b888515221c7cb524180ffb5cbd3b
 Homepage: https://tinygo.org/
 Description: TinyGo is a Go compiler for small places.
 License: BSD 3-Clause
