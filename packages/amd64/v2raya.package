@@ -1,16 +1,16 @@
 Package: v2raya
 Architecture: amd64
-Version: 2.5.16
+Version: 2.5.17
 Priority: extra
 Section: default
 Maintainer: v2raya@daeuniverse.org
-Installed-Size: 91627
-Filename: https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_x64_2.5.16.deb
-Size: 32948782
-MD5sum: 7356f053ae013b32ae6e50e3d480f464
-SHA1: 83df74fea735820b08d9e7dfccc5a175680bf574
-SHA256: b63057c46f60ead0d63f555cceb80b51b5b4aa420e57182548913fa407437b4a
-SHA512: 42b1fd9c97abaedc3088b63e35ca200a397c3689224e6294697800c13b4886c3268ae6cfcb9f73a9da94358cd06df9f15aadc92f5834c9c819bb1653d07484eb
+Installed-Size: 92155
+Filename: https://github.com/v2rayA/v2rayA/releases/download/v2.5.17/installer_debian_x64_2.5.17.deb
+Size: 33117214
+MD5sum: 7b6f3ef3519dff888b96741956bbd744
+SHA1: cd963ddeb78c836e90aed8ca1b0fffa52edd1796
+SHA256: f7b05237274ff0ba92c5e687bf4dd094e9ce43417ba715fcd3459883960111d9
+SHA512: e793527f075f6d99f6ee48f5444ea44164d469d0791fb3db52bd0a5558aa824ef6fde8bfc61ed620e8980e000672dda60c3c6c94f571d5c017d5df1ee8399e7b
 Homepage: https://github.com/v2rayA/v2rayA
 Description: A web GUI client of Project V which supports VMess, VLESS, Shadowsocks, Trojan, TUIC, Juicity and AnyTLS.
 
