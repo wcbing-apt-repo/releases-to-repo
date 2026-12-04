@@ -79,7 +79,7 @@
     "ghost-downloader": "v4.5.11",
     "frpc-desktop": "v2.0.3",
     "motrix-next": "v3.9.9",
-    "boxplayer": "v6.0.1",
+    "boxplayer": "v6.0.2",
     "tssh": "v0.1.28",
     "marktext": "v0.24.0",
     "chsrc": "v0.2.7",
@@ -100,5 +100,6 @@
     "motrix": "v2.5.2",
     "pi-desktop": "v0.24.0",
     "irori-sign-in": "v1.5.0",
-    "irori": "v1.5.0"
+    "irori": "v1.5.0",
+    "nerdctl": "v2.4.3"
 }

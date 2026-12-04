@@ -1,0 +1,19 @@
+Package: nerdctl
+Architecture: amd64
+Version: 2.4.3+1
+Priority: optional
+Section: admin
+Maintainer: wcbing <i@wcbing.top>
+Installed-Size: 31956
+Depends: containerd | containerd.io
+Recommends: rootlesskit, fuse-overlayfs
+Filename: https://github.com/wcbing-deb-packager/nerdctl-debs/releases/download/v2.4.3/nerdctl_2.4.3+1_amd64.deb
+Size: 9020392
+MD5sum: 9188264f01d1cc91051f57435680de82
+SHA1: 0ff73c5dad0b084b9121dbe1494e8ae53ee69193
+SHA256: b7dd798dddf94ba86feb057f4587f12053cfdeab40afb57df1fd073a6b1a079b
+SHA512: 1471b614a009fc8201d752a48e950a13520419d5c69b4b4ed13069ed94724dba15b1887189a858d1358446203062bee10bf61bdb34531681905a760c8667f946
+Homepage: https://github.com/containerd/nerdctl
+Description: Docker-compatible CLI for containerd
+ With support for Compose, Rootless, eStargz, OCIcrypt, IPFS, ...
+
