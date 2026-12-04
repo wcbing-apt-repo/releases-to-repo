@@ -80,6 +80,7 @@ sudo apt update
 | nautilus-extension-any-terminal | [nautilus-open-any-terminal](https://github.com/Stunkymonkey/nautilus-open-any-terminal) | ✅ | ✅ |
 | neovide | [Neovide](https://github.com/wcbing-deb-packager/neovide-debs)* | ✅ | |
 | neovim | [Neovim/Nvim](https://github.com/neovim/neovim-releases) | ✅ | |
+| nerdctl | [nerdctl](https://github.com/wcbing-deb-packager/nerdctl-debs)* | ✅ | ✅ |
 | netease-cloud-music | [网易云音乐 - Web 版](https://github.com/elysia-best/netease-cloud-music-web) | ✅ | ✅ |
 | nexttrace<br />nexttrace-tiny | [NextTrace](https://github.com/nxtrace/nexttrace-debs) | ✅ | ✅ |
 | obsidian | [Obsidian](https://github.com/obsidianmd/obsidian-releases) | ✅ | |

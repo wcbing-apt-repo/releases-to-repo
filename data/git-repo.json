@@ -394,6 +394,13 @@
             "amd64": "nvim-linux-x86_64.deb"
         }
     },
+    "nerdctl": {
+        "repo": "wcbing-deb-packager/nerdctl-debs",
+        "file_list": {
+            "amd64": "nerdctl_{version}+1_amd64.deb",
+            "arm64": "nerdctl_{version}+1_arm64.deb"
+        }
+    },
     "netease-cloud-music": {
         "repo": "elysia-best/netease-cloud-music-web",
         "file_list": {
