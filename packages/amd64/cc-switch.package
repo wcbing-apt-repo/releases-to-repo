@@ -1,16 +1,16 @@
 Package: cc-switch
 Architecture: amd64
-Version: 4.0.47
+Version: 4.0.48
 Priority: optional
 Maintainer: Jason Young
-Installed-Size: 52530
-Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: https://github.com/farion1231/cc-switch/releases/download/v4.0.47/CC-Switch-v4.0.47-Linux-x86_64.deb
-Size: 22405496
-MD5sum: b12a3a63101697cd9a73128ed992a6fc
-SHA1: a8368fd015079da4b262ce73b9e792789f5a2f8b
-SHA256: b935ea9abe03e789a6a888c16db71437d1266cfe8189c0c8372e68a9f010dd85
-SHA512: 04229aa31a46de4f668c6a443d4167ed19d572c26595bd831318ec659eda23412db1323ac1ef035dc2b980fdc47de849316a25989496a3c0332713e381db8d85
+Installed-Size: 53247
+Depends: libssl3t64 | libssl3, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: https://github.com/farion1231/cc-switch/releases/download/v4.0.48/CC-Switch-v4.0.48-Linux-x86_64.deb
+Size: 22689448
+MD5sum: 801dbd64c3ee4563a22c414c3c146672
+SHA1: b45a3e051b81dbd0884dc93b01bbf87faad26048
+SHA256: 16a3b5bcaf83c2536cacb25311f5956622f26c822f7a925ce2ea37ee76d7042b
+SHA512: 9e64ca695fcbdf5a4cca97faa9e79a53d3062d8242981fad4a7e58522af0906514184b3d8222f70d6df9d55aa9be878842cf6e82d4b22f51ac6175afd54f2bc8
 Description: All-in-One Assistant for Claude Code, Codex & Gemini CLI
  (none)
 
