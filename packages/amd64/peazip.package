@@ -1,15 +1,15 @@
 Package: peazip
 Architecture: amd64
-Version: 11.4.0
+Version: 11.5.0
 Priority: optional
 Section: contrib/utils
 Maintainer: Giorgio Tani <giorgio.tani.software@gmail.com>
-Filename: https://github.com/peazip/PeaZip/releases/download/11.4.0/peazip_11.4.0.LINUX.GTK2-1_amd64.deb
-Size: 14477428
-MD5sum: fba542598b7f5f29704b89cff9663308
-SHA1: b498f4ab134806deb52653c965c1de0d614d7390
-SHA256: b4ec801e857f232518cfc91d74690d27d35dbf911308b671d5156fc5c631956c
-SHA512: fd379db455f4cdb5c476ffadf008693564caf58b54054d920bed3f89274cae381815d3189b96cec40e401c6e3fbea5c1c70c8448168ddb4964a2642590dc4675
+Filename: https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip_11.5.0.LINUX.GTK2-1_amd64.deb
+Size: 14783448
+MD5sum: 11f1c0e39a0ef6e5eec0dbf3fb3b4cbe
+SHA1: e15725421c9102e8c72f94fb912ce2f6a38c0165
+SHA256: aeec1edf737eff977d3204d535a47433e86982d27514faa3c2e9c4afdce32d5d
+SHA512: d8163c8b5cf716c49e9c13363be7a723ce629d3434c62405b244073c75d00dcaed81f139f976b3d2fe1f8f270b06f5f94496a4b2aeb55e13e91e6d93bb11a720
 Homepage: https://peazip.github.io
 Description: PeaZip free file archiver utility, GTK2 build
  PeaZip is an Open Source (LGPLv3) cross-platform archive manager utility, 
