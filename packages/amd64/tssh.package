@@ -1,16 +1,16 @@
 Package: tssh
 Architecture: amd64
-Version: 0.1.28
+Version: 0.1.29
 Priority: optional
 Section: net
 Maintainer: Lonny Wong <lonnywong@qq.com>
-Installed-Size: 22740
-Filename: https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_linux_x86_64.deb
-Size: 8550758
-MD5sum: 656a390392e6bf8b20c93e0012a2f4cf
-SHA1: 0b59aa17f6e806a5a997ae086173d1bdc3dda224
-SHA256: 4695df5d27a181d88a5bc40dd125bc3a3b4b2b3ae442940d1684fef0245af4e9
-SHA512: 7be8c18d2a5fb0dd909c6e97dda59645f25b2007c819d09a007a7a8bafc655b71eeb52ff36778d713895c2eca25d9adcc6e49b268d19886a900cde2fd121df36
+Installed-Size: 22756
+Filename: https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_x86_64.deb
+Size: 8559854
+MD5sum: cabfdbd88082376416183433ae03c9e6
+SHA1: c13d98c93f63c6a7bf26731adac0d441bb43c917
+SHA256: 09bcfaef28249666d97666b4e042e9bcdd60e5cc5d10b10e39fd2dcebce4a85e
+SHA512: 76b40a4c59a00de2564bcac47f9817fea3765e3f131bd7ad73b261d9f7a6e95def1fa9b71e4a0834e8e8adc9c33dc79449cbef7accd2be8a94efbcbc7ebe91ee
 Homepage: https://trzsz.github.io/tssh
 Description: tssh is a highly OpenSSH-compatible client with extended features.
 
