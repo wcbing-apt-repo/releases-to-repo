@@ -1,15 +1,15 @@
 Package: nexttrace-tiny
 Architecture: amd64
-Version: 1.7.6+1
+Version: 1.7.7+1
 Priority: optional
 Section: net
 Maintainer: wcbing <i@wcbing.top>
-Filename: https://github.com/nxtrace/nexttrace-debs/releases/download/v1.7.6/nexttrace-tiny_1.7.6+1_amd64.deb
-Size: 5736376
-MD5sum: c3f9d10f1ed7e05349acc64467087c05
-SHA1: 5c9264a584d9e88ef60860c6bbcb746a2b065244
-SHA256: b45007b8e756db3d667914ac1c2fdeb9f4a48e5c621612471c50ed9de40ad757
-SHA512: eb8feafe77fe3f6cbaea2623efe357a8bf4bb5470d664e80ef25cde6c1b18a9f0d0e7975aff435b553d178c4d5c062e2f71be105125c22a9bae8ae29e47ff3a9
+Filename: https://github.com/nxtrace/nexttrace-debs/releases/download/v1.7.7/nexttrace-tiny_1.7.7+1_amd64.deb
+Size: 5511832
+MD5sum: a979a88c52eaaa2b5345e4ea71668a0b
+SHA1: 6291940a9c3b44795d6f5b45d4f2c731bd82ffc9
+SHA256: cd3866813defbe3424eb7b2c632169f847442fb0e2bd5dcaa790899c685afa12
+SHA512: 28b42dc2554a8f651d3bd06fbd95fff17b78302550a2aea6eb687381fe31f48531f106901ccc5a4ff76cb9913258e8423dfcad9677d714a747479c1eb7d692b9
 Homepage: https://www.nxtrace.org
-Description: NextTrace tiny CLI with traceroute only
+Description: NextTrace lightweight CLI with traceroute, MTR, MTU, and Fast Trace
 

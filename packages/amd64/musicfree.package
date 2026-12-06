@@ -1,19 +1,19 @@
 Package: musicfree-desktop
 Architecture: amd64
-Version: 1.0.0
+Version: 1.0.1
 Priority: optional
 Section: sound
 Maintainer: maotoumao <lhx_xjtu@163.com>
-Installed-Size: 295526
+Installed-Size: 295587
 Depends: libgtk-3-0, libnotify4, libnss3, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, libsecret-1-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs
 Recommends: libasound2t64 | libasound2 | pulseaudio
 Suggests: gnome-keyring, lsb-release
-Filename: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-linux-amd64.deb
-Size: 97691216
-MD5sum: 25d493751adff7f0be55d39fb8d4a9d5
-SHA1: 763b190f2cdcad94ded78bd1816a9e01ac323b9e
-SHA256: e863d8dee8c043a34da3d9a14ea26e1ad85d5ee54fa5679909ba33b1aacb1d27
-SHA512: ec3dc8ed7f0cbbf8a54b536626c730fcac8f7e774986f35a67803b28bfd36435bb148932c43710ce478e6304cfc4e0da2a0aabc3b396db7084690a352ba40bff
+Filename: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-linux-amd64.deb
+Size: 97708752
+MD5sum: 5c47313086dfc6af765663d65e78d308
+SHA1: 883bfb4f2a47b55149d90e3e0d63850dd9e4d4cb
+SHA256: 76650e05de10ed8fe0cb283fbf609b98641a2907b1ba3f2bce949c0d8e556430
+SHA512: 1827c25165a36604ecd484e4e5a8d04001ea2c633c2924f5598984679230955ef01a65e8facaf59bec6d2852f7991435dfaed8ace1e6d22cfad821160c781322
 Homepage: https://musicfree.catcat.work
 Description: A plugin-based music player
  MusicFree 是一个插件化的音乐播放器。A plugin-based music player.
