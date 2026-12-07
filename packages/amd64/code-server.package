@@ -1,16 +1,16 @@
 Package: code-server
 Architecture: amd64
-Version: 4.146.0
+Version: 4.149.0
 Priority: optional
 Section: devel
 Maintainer: Asher <asher@coder.com>
-Installed-Size: 732848
-Filename: https://github.com/coder/code-server/releases/download/v4.146.0/code-server_4.146.0_amd64.deb
-Size: 270790270
-MD5sum: 0a800f3b24a09f75868ad3eaa0dc6287
-SHA1: 049d10c6381e398e77b1861531eb05201ae5c1bc
-SHA256: e4825ae7afb441dfa63a4f579c121569de7c7958d2f35c3d18d803c8a3c7018f
-SHA512: cac44a29084e53d0c1b13b3edc039c1d605c4e09a177df03635d2f32b230fefa04c8c5d78f4a587852a4243f3dd690c8685f87924077703ec2accad7629e5999
+Installed-Size: 721089
+Filename: https://github.com/coder/code-server/releases/download/v4.149.0/code-server_4.149.0_amd64.deb
+Size: 269399548
+MD5sum: 421940f3c59af6b94e63418c46246646
+SHA1: 9dd6fc477db092577704dab42a3b149c482cb1ae
+SHA256: 343bd654c96e276f26af6d7c636aff24461e3ebc044f41a65726755b7750973b
+SHA512: 5804eb500d23f828e4c062404ce3d6de89285b72179758bd501807ceb62f682c894c28ccf43947361479becd8d11eef82737bf082f5f3369ae2fe3fa49398f94
 Homepage: https://github.com/coder/code-server
 Description: Run VS Code in the browser.
 Vendor: Coder
