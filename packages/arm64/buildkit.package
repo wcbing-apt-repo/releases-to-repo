@@ -1,0 +1,32 @@
+Package: buildkit
+Architecture: arm64
+Version: 0.35.1+1
+Priority: optional
+Section: admin
+Maintainer: wcbing <i@wcbing.top>
+Installed-Size: 188368
+Depends: containerd | containerd.io
+Filename: https://github.com/wcbing-deb-packager/buildkit-debs/releases/download/v0.35.1/buildkit_0.35.1+1_arm64.deb
+Size: 66096040
+MD5sum: bf7ac8c49ef1cab63e8e539f1a84b7df
+SHA1: b519a7ed10bc2a1e1f1a56a95b6f632e9a9abe47
+SHA256: 2d6bb6683d0760a563a8ed665ac37efd612ac77dd6e3fc3939a93c912b76ecea
+SHA512: 2199458fea019d853161b6694b15abc9fe545b46b441a3560f22428e4fb88bb947e57343510cf24a43e14df40e7e60d910a510f6b2515d048ea808cfa4394189
+Homepage: https://github.com/moby/buildkit
+Description: concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit
+ .
+ BuildKit is a toolkit for converting source code to build artifacts in an efficient, expressive and repeatable manner.
+ .
+ Key features:
+ .
+    - Automatic garbage collection
+    - Extendable frontend formats
+    - Concurrent dependency resolution
+    - Efficient instruction caching
+    - Build cache import/export
+    - Nested build job invocations
+    - Distributable workers
+    - Multiple output formats
+    - Pluggable architecture
+    - Execution without root privileges
+

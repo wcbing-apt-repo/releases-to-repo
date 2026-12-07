@@ -1,19 +1,19 @@
 Package: balena-etcher
 Architecture: amd64
-Version: 2.1.9
+Version: 2.1.12
 Priority: optional
 Section: utils
 Maintainer: Balena Ltd. <hello@balena.io>
-Installed-Size: 538668
+Installed-Size: 532452
 Depends: libgtk-3-0, libnotify4, libnss3, libxtst6, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs-bin, libasound2, libatk1.0-0, libc6, libcairo2, libcups2, libdbus-1-3, libexpat1, libfontconfig1, libfreetype6, libgcc1, libgdk-pixbuf2.0-0 | libgdk-pixbuf-2.0-0, libglib2.0-0, liblzma5, libnspr4, libpango1.0-0 | libpango-1.0-0, libstdc++6, libx11-6, libxcomposite1, libxcursor1, libxdamage1, libxext6, libxfixes3, libxi6, libxrandr2, libxrender1, libxss1, polkit-1-auth-agent | policykit-1-gnome | polkit-kde-1
 Recommends: pulseaudio | libasound2
 Suggests: gir1.2-gnomekeyring-1.0, libgnome-keyring0, lsb-release
-Filename: https://github.com/balena-io/etcher/releases/download/v2.1.9/balena-etcher_2.1.9_amd64.deb
-Size: 151512800
-MD5sum: 6b3fcb0518586ea3d2fdacaa66c4c301
-SHA1: 4ebc3e4875fcd87b2911f92f8c8e53cd78e67a5c
-SHA256: 7e0d0e0986e5d0f3d9c03a4c0004f9891235150e0da99fa0bc332d8c03f1a4c0
-SHA512: c2970c8fddfa749e260ca03d156650baf8b115b90327148ec895397d25022e2eceec96f7d573daeb8135d7cc5efa22c29d7592fefd9e3d41b5c3550e985786f5
+Filename: https://github.com/balena-io/etcher/releases/download/v2.1.12/balena-etcher_2.1.12_amd64.deb
+Size: 149878298
+MD5sum: d6f735ac53f3d02b0f2c8332a76f1bfa
+SHA1: 05b8aaa40d0d7a1e6129e94a72136df0128b979d
+SHA256: 1210dd4c708746e1760575f0c65cfa600bc435a759471165eda8c36e308b4629
+SHA512: dc3c552552af03fbbf87011b251f792a7d722bf2554d87b82335f8437218b5cfcf47573ec62f77ea6a81eae0bc8387ab2b80c798c008a2d08ad73d3d116970c5
 Homepage: https://github.com/balena-io/etcher
 Description: Flash OS images to SD cards and USB drives, safely and easily.
  Etcher is a powerful OS image flasher built with web technologies to ensure 
