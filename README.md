@@ -27,6 +27,7 @@ sudo apt update
 | bat | [bat](https://github.com/sharkdp/bat) | ✅ | ✅ |
 | bottom | [bottom (btm)](https://github.com/ClementTsang/bottom) | ✅ | ✅ |
 | boxplayer | [小白羊 BoxPlayer](https://github.com/gaozhangmin/boxplayer) | ✅ | ✅ |
+| buildkit | [BuildKit](https://github.com/wcbing-deb-packager/buildkit-debs)* | ✅ | ✅ |
 | caddy | [Caddy](https://github.com/caddyserver/caddy) | ✅ | ✅ |
 | cc-switch | [CC Switch](https://github.com/farion1231/cc-switch) | ✅ | ✅ |
 | cherrystudio | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | ✅ | ✅ |

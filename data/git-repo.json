@@ -26,6 +26,13 @@
             "arm64": "boxplayer-{version}-linux-arm64.deb"
         }
     },
+    "buildkit": {
+        "repo": "wcbing-deb-packager/buildkit-debs",
+        "file_list": {
+            "amd64": "buildkit_{version}+1_amd64.deb",
+            "arm64": "buildkit_{version}+1_arm64.deb"
+        }
+    },
     "caddy": {
         "repo": "caddyserver/caddy",
         "file_list": {
