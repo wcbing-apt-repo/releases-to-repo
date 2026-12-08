@@ -1,16 +1,16 @@
 Package: frpc-desktop
 Architecture: amd64
-Version: 2.1.0
+Version: 2.1.1
 Priority: optional
 Maintainer: luckjiawei
-Installed-Size: 35702
+Installed-Size: 35728
 Depends: libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.0/Frpc-Desktop_2.1.0_amd64.deb
-Size: 11477930
-MD5sum: 04f59398fce80419e82eca267406f686
-SHA1: 18c80e1aeff8af6914674f81a896e3813d8986cc
-SHA256: 15976ec5359f4590a32a57c35f6a5b0e8ab63d49b69656704d54761ccd7d0d36
-SHA512: cc458ef7b5e7f3f08bb1b022604a130f448f107cbe006f9988050bb266ca0a6e1cf9b906a06692e2133761ae3ffa5ab646d428e9a087b12b9b801b976eaa3838
+Filename: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_2.1.1_amd64.deb
+Size: 11483598
+MD5sum: dda8c0025af14b6aad10c62b331bf7a8
+SHA1: 923ab446e1e074ecc0953611d047805ed021538b
+SHA256: 8752670c922dbbf6f0258b0bcb8d687a02ed133effdb1d990d336b6c85900f27
+SHA512: b121f04bdc49f001898633b11e0bc587b1fbec4eee7ac68e402c852da450b6762e2e5bf0ae2783a465aeeb776f1314859f9ad6aec2657d396c228ea87016dece
 Description: FRP Desktop Client
  (none)
 

@@ -1,15 +1,15 @@
 Package: reqable
 Architecture: amd64
-Version: 3.3.18
+Version: 3.3.19
 Priority: optional
 Maintainer: Megatron King
 Depends: ca-certificates
-Filename: https://github.com/reqable/reqable-app/releases/download/3.3.18/reqable-app-linux-x86_64.deb
-Size: 32665424
-MD5sum: 581609dca4bc5136ddb589e6fd8e9f88
-SHA1: 84bde1c73f86b2c7763324376f38d40f407436a7
-SHA256: 75f3c51902b172a808e957fd870019cb69089824f510ba21f186e4a88611e66d
-SHA512: 1c82631469e06276c05ebd075761833d4c1fee689bbb3d746869d20fd7d2f12cd8d5dca352bb8afa154d592e8278592ab811ddd0922b94a96c18cd0fb952c3bd
+Filename: https://github.com/reqable/reqable-app/releases/download/3.3.19/reqable-app-linux-x86_64.deb
+Size: 32675304
+MD5sum: b60240dd4edf84af8c6aa93e00614df1
+SHA1: a62973e866f78155051a4e3b194d9d8825c6aa22
+SHA256: 067c566ed351bd139ad0dcf6ba8f965370bee6b72664fdac69c0e0b424e0ef17
+SHA512: 36907268d6b39db3e00e3f415028f0a86811336dcaa5a147d0f90ceee5bf4280e0efe0e6b05985927af967f064ce5b88a57eabcd4b3622d07245c073ecfe15d2
 Homepage: https://reqable.com/
 Description: Advanced HTTP Productivity Tools!
 
