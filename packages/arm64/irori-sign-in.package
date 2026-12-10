@@ -1,17 +1,17 @@
 Package: irori-sign-in
 Architecture: arm64
-Version: 1.5.0-1
+Version: 1.6.0-1
 Priority: optional
 Section: games
 Maintainer: Diaconu Radu-Mihai <52667211+countradooku@users.noreply.github.com>
-Installed-Size: 2885
+Installed-Size: 1958
 Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.65.1), libgtk-3-0 (>= 3.21.4), libjavascriptcoregtk-4.1-0, libsoup-3.0-0 (>= 3.0.3), libwebkit2gtk-4.1-0 (>= 2.35.1)
-Filename: https://github.com/irori-app/irori/releases/download/v1.5.0/irori-sign-in_1.5.0-1_arm64.deb
-Size: 744820
-MD5sum: 0414059d435deb0df1b7595a91f90ccb
-SHA1: f3d402e03bc1033a92212c7d3ce68e731c082b25
-SHA256: ae0c79ba0ca6cb583dae40445896a9931a40e2fcaf600cd10db63b432e125168
-SHA512: 5cb37d8a4706e26e885263362d8a701eb7ab1eb9904fe26743d2027d5941f61a72ce06ff8678039a8e419f281445071fdff5cc2a15f5c7990029767de0178a39
+Filename: https://github.com/irori-app/irori/releases/download/v1.6.0/irori-sign-in_1.6.0-1_arm64.deb
+Size: 559972
+MD5sum: aaf16398d9b02c2fdba86b4de57d16a7
+SHA1: 357466d6d40fcc2272006a6a01977ede30eb552b
+SHA256: b95040c4e246b481a385e83de78a236027f93dc807b65718132f62b977b3b88c
+SHA512: d7b3e52b03d42ee625aef0084d8b03b7aca94b88d79514444f787cd4e2d69bacd2a3eafe11c99460d3e69c613defb94a3522912b1428d19d7fc2a86b6e224991
 Description: Irori's sign-in and store windows: a store's login page or website in a window
  of its own
  The window Irori shows a store's sign-in page or website in. Without it, Irori
