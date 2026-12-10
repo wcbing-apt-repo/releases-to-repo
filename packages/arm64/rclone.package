@@ -1,17 +1,17 @@
 Package: rclone
 Architecture: arm64
-Version: 1.76.0
+Version: 1.76.1
 Priority: extra
 Section: default
 Maintainer: Nick Craig-Wood <nick@craig-wood.com>
-Installed-Size: 86868
+Installed-Size: 85900
 Provides: rclone
-Filename: https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm64.deb
-Size: 29839130
-MD5sum: 8de59bc8ce1cf07902e5b83b273c5d7f
-SHA1: a725c764ecd6d08a7f8b0fe4e10c810000dc5baa
-SHA256: c486d404ecbc4bb3d54052a0efaf9e652cf0d2c645e4523f7a2aefa112fe029c
-SHA512: b84436e626a22c41b6b8f5e4c923662d489407fde81e82c6090bade75db0dd1b55edccf6d580c67a53909b185dd3981885a4141ad9f0952e537a052f3ea4fee2
+Filename: https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.deb
+Size: 29362710
+MD5sum: 2c1378a2d2174c0336dcb17fbc61d7bc
+SHA1: f77c43b6bf504e683a52c3ddb8ff554c950aa505
+SHA256: 9265560cfed1f2aad3f1db645cc807df1d635e7d0db276343f1f5d3dd94b9163
+SHA512: 8e2e8771e802c9d2d4998f6509b8c278f4409007a1b3e05450ffd2801aaa546afcb4cf1a3183ce373d67462fa89be5289083173d310fc324a02a7745fb50c869
 Homepage: https://rclone.org
 Description: Rclone - "rsync for cloud storage"
  is a command-line program to sync files and directories to and
