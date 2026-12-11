@@ -102,5 +102,5 @@
     "irori-sign-in": "v1.6.0",
     "irori": "v1.6.0",
     "nerdctl": "v2.4.3",
-    "buildkit": "v0.35.1"
+    "buildkit": "v0.35.2"
 }

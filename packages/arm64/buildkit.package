@@ -1,17 +1,17 @@
 Package: buildkit
 Architecture: arm64
-Version: 0.35.1+1
+Version: 0.35.2+1
 Priority: optional
 Section: admin
 Maintainer: wcbing <i@wcbing.top>
-Installed-Size: 188368
+Installed-Size: 188380
 Depends: containerd | containerd.io
-Filename: https://github.com/wcbing-deb-packager/buildkit-debs/releases/download/v0.35.1/buildkit_0.35.1+1_arm64.deb
-Size: 66096040
-MD5sum: bf7ac8c49ef1cab63e8e539f1a84b7df
-SHA1: b519a7ed10bc2a1e1f1a56a95b6f632e9a9abe47
-SHA256: 2d6bb6683d0760a563a8ed665ac37efd612ac77dd6e3fc3939a93c912b76ecea
-SHA512: 2199458fea019d853161b6694b15abc9fe545b46b441a3560f22428e4fb88bb947e57343510cf24a43e14df40e7e60d910a510f6b2515d048ea808cfa4394189
+Filename: https://github.com/wcbing-deb-packager/buildkit-debs/releases/download/v0.35.2/buildkit_0.35.2+1_arm64.deb
+Size: 66141020
+MD5sum: 25941ea220225213b20031c5a4f3b3b2
+SHA1: d5c431f5bbeee4aabbf7d4ddde1c1f22b7839dba
+SHA256: b9d1a0ab85ed8f0c45271520861e93b4564aef28d9a8f45a60c9fe00318887c1
+SHA512: 7371466b6f5b4120b5529a6011800c9de7748abb07abd58e3637056f82951d4855e5287511db0bdb49aa2b8ba1df4437d4ab7ac9d18bf04ee5b3645203cbbbbd
 Homepage: https://github.com/moby/buildkit
 Description: concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit
  .
