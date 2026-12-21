@@ -1,18 +1,18 @@
 Package: cherrystudio
 Architecture: amd64
-Version: 2.2.9
+Version: 2.2.10
 Priority: optional
 Section: default
 Maintainer: electronjs.org
-Installed-Size: 1073966
+Installed-Size: 902501
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-linux-x64.deb
-Size: 293912180
-MD5sum: 0693d2f953359e0360e9dbf7d1e56c46
-SHA1: 398f7f67caf3bb10f328a016fd5181a1b40e37ed
-SHA256: 379ef12585a36a806f7b5e628d58b79bb5c030e97abae072da265dc2b38193b5
-SHA512: d7183b98286cf76dcdb2965c12505b75b6dab4d14acaf1726a74bed4647ba1a764b9a582fa133952def2bd283c956c7999a5f4b0b64e922c0247ef08c46f5930
+Filename: https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-linux-x64.deb
+Size: 283846816
+MD5sum: ea9d64bcfe3e36a6c956d46c0f2c1676
+SHA1: 00459ecbff4ac4dd1b0c02e4221888311912c429
+SHA256: a9c6724b9dfa6b6508825c4686457849d2f61588901efd92495f7dbc6c2d286b
+SHA512: 8a64f8b14ce1c568619325cef078caefe9c292e91acf27ad8821e8b7f6e274f132b7d83c9ce61b206ac2a873ed8d7c51abf76cb548cf36815a2ae3631b3c8e70
 Homepage: https://github.com/CherryHQ/cherry-studio
 Description: 
   A powerful AI assistant for producer.
