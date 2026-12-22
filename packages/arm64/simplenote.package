@@ -1,18 +1,18 @@
 Package: simplenote
 Architecture: arm64
-Version: 2.27.2
+Version: 2.27.3
 Priority: optional
 Section: default
 Maintainer: Automattic, Inc. <support@simplenote.com>
-Installed-Size: 476992
+Installed-Size: 478580
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: https://github.com/Automattic/simplenote-electron/releases/download/v2.27.2/Simplenote-linux-2.27.2-arm64.deb
-Size: 148889920
-MD5sum: 4dc0fb45c7b0f877a073bea7d6a3be78
-SHA1: 18b99d3f55b10b97977ff31e99e3388843290371
-SHA256: 22d14cf08e3f7af454140c5df84bd616bfe9434e138c9316b637de9ad6d0c039
-SHA512: 8b18943568f7f33a1e78a696cae361ac3f6b568811f50d384e28125c1b5ff1c91e18ba34dde221ece109ab185c631c1d0da52a9a4bf865764e3c5345d4cde041
+Filename: https://github.com/Automattic/simplenote-electron/releases/download/v2.27.3/Simplenote-linux-2.27.3-arm64.deb
+Size: 149233738
+MD5sum: 01afc4959a2b27f124071198e4fd7c7d
+SHA1: 3058ab877ed5e299ea6355fd8590932f5ab9f907
+SHA256: 9f2a90d3746645f3b73065449a8f65f07365f885baa7584fa95f2e65fc9c99f4
+SHA512: ebe438af87ea4ee1afa3e371b6dda04d43a3580d8b1aa242f9ec407be613fed75ca3d0e87d843e3d803bf6a4145beffc679ce6898aa9166aa50e2402744b9ceb
 Homepage: https://simplenote.com
 Description: The simplest way to keep notes
   Simplenote is an easy way to keep notes, lists, ideas and more. Your notes stay in sync with all your devices for free.
