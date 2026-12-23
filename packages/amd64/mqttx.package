@@ -1,18 +1,18 @@
 Package: mqttx
 Architecture: amd64
-Version: 1.13.3
+Version: 1.14.1
 Priority: optional
 Section: default
 Maintainer: EMQX Team <yusf@emqx.io>
-Installed-Size: 358688
+Installed-Size: 384155
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX_1.13.3_amd64.deb
-Size: 90758926
-MD5sum: 93af1206541f8ef8c33dbaa7fe3b3fa1
-SHA1: a1100e2c79864f2adbb991993fb51eb23726cb8b
-SHA256: 8ae30177345219b5c661defc1f4e2f225453e554d2f89e7c03de47cd40c495f0
-SHA512: 883148d6b051ed4de505db751ad6b7ff53aa3b25292dd945d0f3b75a3eb8f3e240afd87a3f667a97ec154a63fb4a12b61565ce0cab00d0a6b792ad82f48b9909
+Filename: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX_1.14.1_amd64.deb
+Size: 92630556
+MD5sum: 94ba94efb1b5ff6a9f0af8c16b6d2cb7
+SHA1: 7c160e235cf7a4512813d3468e2a2b11d7027c03
+SHA256: 415a61ea46f1927d4b116d5eb697814f81c067d2ec76d18ac798b0f9eaee5a8b
+SHA512: d9934596c4fd2f25206948b39066fedcc2bcaf8875a7711a9ac40908f84bde4389eeafe7894bad62f3df9463ca0ebcf55ee589e62a99987887dbe61eede5151d
 Homepage: https://github.com/emqx/MQTTX#readme
 Description: 
   MQTT desktop client
