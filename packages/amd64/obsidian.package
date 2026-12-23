@@ -1,18 +1,18 @@
 Package: obsidian
 Architecture: amd64
-Version: 1.15.1
+Version: 1.16.2
 Priority: optional
 Section: default
 Maintainer: Dynalist Inc.
-Installed-Size: 347799
+Installed-Size: 305497
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/obsidian_1.15.1_amd64.deb
-Size: 107976848
-MD5sum: 9d1fba1b972810c8fbbcfabee533d6dc
-SHA1: 0515a0e5d18fa16c78c880b877cf7347796b757f
-SHA256: f77b6dfc8c040214f2febad2b1b9b051b6a838a47b0f4fb90a31cfcb79b8fcec
-SHA512: 5349036981fad92a43277a7fee064935f30dafd9f41309f427c1f4a0a6cf22543e06989ddbfe60b3fde753a1c6a001131c1640cd3fc4b404ff0c3c41a902908c
+Filename: https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/obsidian_1.16.2_amd64.deb
+Size: 107992072
+MD5sum: 242c339b460e202b71abdf01440c0b16
+SHA1: 744d7d7cf444c2847f6e5bbd27a04a5b528c543c
+SHA256: e9423adc37eda5fd60abb335a4c3b5e008c204ec90dfb59b7ab68dc557bcaeaf
+SHA512: df3c3865c98703ad7d8644fa52545cf3dac679a15aab7a7789a73963c9398699d16313528c2730ac6a83a70dbc1739d320702933a82c61191b16faece5579e8d
 Homepage: https://obsidian.md
 Description: 
   Obsidian
