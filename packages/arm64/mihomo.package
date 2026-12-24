@@ -1,16 +1,16 @@
 Package: mihomo
 Architecture: arm64
-Version: 1.19.35
+Version: 1.19.36
 Priority: optional
 Section: net
 Maintainer: MetaCubeX <none@example.com>
-Installed-Size: 56035
-Filename: https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-arm64-v1.19.35.deb
-Size: 20605636
-MD5sum: 33eaca9ce894508bd41a8576b2cd3137
-SHA1: 5184a1b8327c8a7f28c921c6fd53d908dfb09ffe
-SHA256: 1059ebd4714809641e2330c524f4185cc8bd8db4c1718ff43ae5506d98127641
-SHA512: 44c61bf4106232e9b5d20b230ba556c0eb2c3fce027058d899a0d83630806686ffb44f85e5e960d2806d7d9a1ed2313c73bc4c2b235c290ae4a6ba4e51514b3d
+Installed-Size: 61667
+Filename: https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-arm64-v1.19.36.deb
+Size: 22758016
+MD5sum: 5414178f057d04554197ab7be82b7ae3
+SHA1: ff4faac393aac5a61358ac1b7e25c4d68cbabed3
+SHA256: 43ef593f2baaef6097b83b98a38f2779d00dfbc38bb7e01c6c9e2f01681beb92
+SHA512: 0c7540a1ca012e88a19123b8ccdc5b89512de4e834de64ebdcc9f534c0e4b1779ec9512aef5922619a1beddf84f1c86f24a0e7a49e6ec6c779abff0511ca94b6
 Homepage: https://wiki.metacubex.one/
 Description: The universal proxy platform.
 License: GPL-3.0-or-later
