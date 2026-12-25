@@ -1,16 +1,16 @@
 Package: msedit
 Architecture: arm64
-Version: 2.0.0+1
+Version: 2.1.0+1
 Priority: optional
 Section: editors
 Maintainer: wcbing <i@wcbing.top>
-Installed-Size: 384
-Filename: https://github.com/wcbing-deb-packager/msedit-debs/releases/download/v2.0.0/msedit_2.0.0+1_arm64.deb
-Size: 131372
-MD5sum: f75ea2b2860386b367315e64299159a5
-SHA1: ad0a0a9512c6119d1446dc600bb45debe5bc9114
-SHA256: 081328ec2fcfca0bb0177daa715e5217c9d8cdb47c4d01268dc0a2c5f00491f0
-SHA512: 5cb1b7c6e7174200a9073687867f11029187ab73650392f932a67e32cac5afe4c9ed3d564ce584dbb1c4ba684388ef1d1c980d9784a68e966571572ce34c4d1f
+Installed-Size: 448
+Filename: https://github.com/wcbing-deb-packager/msedit-debs/releases/download/v2.1.0/msedit_2.1.0+1_arm64.deb
+Size: 149684
+MD5sum: 3e47598a47671d1e0f3f2c69ba5da8c0
+SHA1: 96aefd3429f1a6da9a65022702eac524a8506a09
+SHA256: 5498660e24a4ac62c3708071dee6a2205cbae896b713fd6ec7fd15075d1d2084
+SHA512: 0c42836b188db1e4b1b2969c980531d17cbe7310845dab46f69c3d27a8c40b27516a2f00541997e16a2216bcbb1247dfee152e8c5e16f01b5e3cdf25b5003eee
 Homepage: https://github.com/microsoft/edit
 Description: A simple editor for simple needs.
 

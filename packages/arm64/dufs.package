@@ -1,16 +1,16 @@
 Package: dufs
 Architecture: arm64
-Version: 0.47.0+1
+Version: 0.49.0+1
 Priority: optional
 Section: web
 Maintainer: wcbing <i@wcbing.top>
-Installed-Size: 3444
-Filename: https://github.com/wcbing-deb-packager/dufs-debs/releases/download/v0.47.0/dufs_0.47.0+1_arm64.deb
-Size: 1467224
-MD5sum: fe0634e35868345630a300aceda49193
-SHA1: 8493d7b0e7836b83e265efe6a4363da6e1e2d31f
-SHA256: b518bb73e5eab5831f5cea84b137b46a64f7d00e22e48bda6e31909d8c2d203f
-SHA512: aadf6253d0a368f6eb0a65725244b1fdd49256c0dc1c8056ffb6d9a2cce4c2596396306bdb21002f635ae9b2b25ddda64d5a73bddff0b6c22fcffc88e1962022
+Installed-Size: 4040
+Filename: https://github.com/wcbing-deb-packager/dufs-debs/releases/download/v0.49.0/dufs_0.49.0+1_arm64.deb
+Size: 1686840
+MD5sum: ed5cbb5bfe334d82c148120c731a7836
+SHA1: a1c32fbdf554aaadd8dbebc1f5f342ab168e466e
+SHA256: 23ed524fc70f570fc1795e26e9911659f08ba1460456a08d11352b0de2263f30
+SHA512: 5516098223bf00461a4affb394c9b46ee2485d2f9433d7fc220d0fde36160d32d07b9ef9313e9c939360a8943bbd253a7f5404870c4cfb0bcbcabdeeb7e6df83
 Homepage: https://github.com/sigoden/dufs
 Description: A file server
  A file server that supports static serving, uploading,
