@@ -1,18 +1,18 @@
 Package: siyuan
 Architecture: amd64
-Version: 3.9.0
+Version: 3.9.1
 Priority: optional
 Section: default
 Maintainer: Yunnan Liandi Technology Co., Ltd. <845765@qq.com>
-Installed-Size: 796559
+Installed-Size: 789368
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-linux.deb
-Size: 235215692
-MD5sum: d171eb8f9f329613b4c8e73921262650
-SHA1: 5afe0b3298ebd2fbaaea874bc7e7168e3d32fad9
-SHA256: c4ceb545583e829828568cdc3afe02cc49d0295b485aca0cc3b5b1cf8d2b32ef
-SHA512: 3505e024bd218561d6f8192871de1cb70d693941b2b1b9ce870c29202bb6269d09ac943ec2ac932ea49d4e41140af67f7546be4874204c1f47f5df4d2c08d5cf
+Filename: https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-linux.deb
+Size: 237902120
+MD5sum: dd50d614c6dfe5ed62d021841816aa9a
+SHA1: d3174b2d4ec993504d6aaec9b302880c39461f0b
+SHA256: 10ccaef1e1365cae2eb3e4bba1ee456c986bff38163d689d004f488e53a9ef19
+SHA512: 82f46b3f84ef4455ad9ceb6f266cde2308ea0b7c4b4d7a51302c3f3aaccd1afd93d5f8f12486e051b3461e7e3c31362ee77c74740357dc54b80a4de274aec1a2
 Homepage: https://b3log.org/siyuan
 Description: 
   From thought to insight, with agents
