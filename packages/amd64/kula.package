@@ -1,12 +1,12 @@
 Package: kula
 Architecture: amd64
-Version: 0.22.0
+Version: 0.23.0
 Maintainer: c0m4r
-Filename: https://github.com/c0m4r/kula/releases/download/0.22.0/kula-0.22.0-amd64.deb
-Size: 5093388
-MD5sum: 98959b01f7bef8b933221603a076eea3
-SHA1: a9d38d181476a5f152649d2cd0e1cc884eba6f3f
-SHA256: d5e06e1f6e58d35fa245163e70571d61c2b601ba79038955dc9d980425372b8e
-SHA512: 81fd1edc9d55e303495263580753011633d40ebccef59efd224aafa18f8442e246cdf144d68e9a997f202b5842a246769b78d5070f5f25f5b0a4842cc7675c1f
+Filename: https://github.com/c0m4r/kula/releases/download/0.23.0/kula-0.23.0-amd64.deb
+Size: 5257788
+MD5sum: 75002868a8621ca9078979f6e11c1849
+SHA1: dff502eb79ccfdf2d9d2f65351951a08933a13b0
+SHA256: e6b35be1ac03858fffd4cf342b2d33b8b994d498ab4fdb07bb49303061bac795
+SHA512: 271f97654fe3a943957d1a21706dec7ac9fbcb6842acb22f6524afd3794157af30740f0e7aadddf2d573bcb75eef589b5022ffabb28aefb95b294079f64bd8a6
 Description: Lightweight system monitoring daemon.
 

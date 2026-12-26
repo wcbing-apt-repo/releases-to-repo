@@ -1,18 +1,18 @@
 Package: bottom
 Architecture: amd64
-Version: 0.16.0-1
+Version: 0.16.1-1
 Priority: optional
 Section: utility
 Maintainer: Clement Tsang <cjhtsang@uwaterloo.ca>
 Installed-Size: 5423
 Depends: libc6 (>= 2.34)
 Conflicts: btm
-Filename: https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_0.16.0-1_amd64.deb
-Size: 1614320
-MD5sum: bbe36c01acbf8d651f1dfc8526ca7c05
-SHA1: 69ea44cc2e7b2c081e8277d965b9de88086ed4d6
-SHA256: e0842c9da3e0182d42f187d9d22a5ee4aac89580df507e905cc309d37630eaa2
-SHA512: fa2d75a18ea36f036d280f4d29957a0f2ececc83f1f16bc8ff89d8d73b419e55b37a282794e3a6793d140f30b2dedce6896af9f6d595298a9f07fcd5ab44cb55
+Filename: https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_0.16.1-1_amd64.deb
+Size: 1615000
+MD5sum: 94a8b29423648c42f92118ded0eaefa6
+SHA1: c96f94b72b541369f31492baa4c95884e78b7ec0
+SHA256: 9e5a810b2d63b79a85803650308ac075ef81447e44a4b09ec0cfd0975dace039
+SHA512: f19176db5275675cc8e02724d043204b8b9f8931690b4ef432f778a65c66501423d5f722a3b20da857892e3cc7fabed6081641e9ea918c84d26b9dbee748d238
 Homepage: https://bottom.pages.dev/stable
 Description: A customizable cross-platform graphical process/system monitor for the
  terminal. Supports Linux, macOS, and Windows.
