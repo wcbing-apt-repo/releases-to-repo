@@ -1,21 +1,21 @@
 Package: Kazumi
 Architecture: arm64
-Version: 2.5.1
+Version: 2.5.2
 Priority: optional
 Essential: no
 Section: x11
 Maintainer: madoka773 <valigarmanda55@gmail.com>
-Installed-Size: 94504
+Installed-Size: 94692
 Depends: libayatana-appindicator3-1,
          gir1.2-ayatanaappindicator3-0.1,
          libwebkit2gtk-4.1-0,
          libva-wayland2
-Filename: https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_linux_2.5.1_arm64.deb
-Size: 35262086
-MD5sum: fc58fef54362d59b978ddd6b6d6fac74
-SHA1: a1790d0e85f8eb0e2290aa05bffbd90d38b23226
-SHA256: 2d604dab18ee33f48ad5b16f652a5024695e2c4069d67939eb5d32321059e977
-SHA512: 0c949791dc18d9be369fc034824bd593d755dc7be33636d56e66db9e4531a7c2d5b8e175bc8f14b1dbf5fd7b2ebfbd1efb1fb81603ae8a9596351252be09025d
+Filename: https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_linux_2.5.2_arm64.deb
+Size: 35351392
+MD5sum: dc57e733a11e123b60bb0b2a1d30fcb0
+SHA1: 1d80a8f45df0004e6123ef88a03648d390ea0daa
+SHA256: e48ec08efd85db7c89c0982d2c6499b15fd12deae45d830df021115dd35bf466
+SHA512: 31e2699cd91f0d0818dfe355c6dccabb87208cde8950aaad5db8cdb3c6d038353a28b8495f4c271544b1ead1cf683264e82ad3157a592382f0234f5c011482da
 Homepage: https://github.com/Predidit/Kazumi
 Description: Watch Animes online with danmaku support.
 
