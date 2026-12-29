@@ -1,16 +1,16 @@
 Package: cc-switch
 Architecture: amd64
-Version: 4.0.64
+Version: 4.0.65
 Priority: optional
 Maintainer: Jason Young
-Installed-Size: 75198
+Installed-Size: 76134
 Depends: libssl3t64 | libssl3, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: https://github.com/farion1231/cc-switch/releases/download/v4.0.64/CC-Switch-v4.0.64-Linux-x86_64.deb
-Size: 26493090
-MD5sum: 91f9d6f2f6e43033b427e955021141dc
-SHA1: 8abf0d72c01febe7b3e7f5494182daffba96d51d
-SHA256: a87363afb526892d883d6a852e15d82c87c692f04bc57d0fb0dff7ffd93f9a13
-SHA512: fcbc0bfe2b79147966523e594cff4bff6bdb7198ad364dbd235c4082bc127fa7929251f79f6426a3ac348291ddd470bc2c11a5114e0e12934e60c865ce228407
+Filename: https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-x86_64.deb
+Size: 26753730
+MD5sum: b21b86c1417a46e467cf3679e7fa7279
+SHA1: 2fd03f514435e960969ebf525b696895a30d594e
+SHA256: c378e9d9d37964aab45045eca108d2cdf76c957fdbe770cd677e49e6e63eeac0
+SHA512: 51e6308ace6838ef5699ef25b5e1512ef0bcdde73616b71b17b84fc35e13baacc5ef2c421339c564d20c3b3559902e94a2b03eb389eff6ec00a1acf1af6ff92e
 Homepage: https://ccswitch.io
 Description: All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools
  CC Switch is an All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools.
