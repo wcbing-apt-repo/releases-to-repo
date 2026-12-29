@@ -85,7 +85,7 @@
     "chsrc": "v0.2.8",
     "escrcpy": "v3.3.1",
     "heroic": "v2.22.4",
-    "dbx": "v0.6.85",
+    "dbx": "v0.6.86",
     "v2raya": "v2.5.18",
     "v2rayn": "7.25.6",
     "cc-switch": "v4.0.65",
@@ -99,9 +99,9 @@
     "yetease-music": "v0.2.14",
     "motrix": "v2.7.2",
     "pi-desktop": "v0.25.2",
-    "irori-sign-in": "v1.6.8",
-    "irori": "v1.6.8",
+    "irori-sign-in": "v1.7.0",
+    "irori": "v1.7.0",
     "nerdctl": "v2.4.5",
     "buildkit": "v0.35.2",
-    "irori-session": "v1.6.8"
+    "irori-session": "v1.7.0"
 }
