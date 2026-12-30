@@ -1,15 +1,15 @@
 Package: chezmoi
 Architecture: arm64
-Version: 2.75.0
+Version: 2.75.1
 Priority: optional
 Maintainer: Tom Payne <twpayne@gmail.com>
-Installed-Size: 39393
-Filename: https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_arm64.deb
-Size: 15114824
-MD5sum: 1e44b137a36a25dede996f1befd74688
-SHA1: 0018325149a02924e1c78c7950a2ee1ed4fc77d9
-SHA256: 37796024c718429bba47f83cec7fb6026bea4ca5c07bddc002079898a6a3a281
-SHA512: 696c88005b0a79d3baf41007cd606cb554d93be8c4ad0401b3ef2b3ed5f6c6eb61048da26982005d6388d01a170548f0f8635892730238b5eefda44f3896c9c9
+Installed-Size: 39649
+Filename: https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_arm64.deb
+Size: 15167406
+MD5sum: d10c0e5b7a6e9532a2d27766d075a95e
+SHA1: 001fb3abdc955ec2bd486542eb8f3c49e7794f64
+SHA256: d89ae34ef47f1f12bbc1bee8abf4b4409d380df6c75ea3e627a95554366e7300
+SHA512: e35f40934bd8f2c12709ba337beebdc626c43adecc01cd794018f38f22034574d2779609cd7186c6a42766567beba7d7e8367a45bf66287704dddc4a2f6242dd
 Homepage: https://chezmoi.io/
 Description: Manage your dotfiles across multiple diverse machines, securely.
 
