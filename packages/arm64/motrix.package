@@ -1,21 +1,21 @@
 Package: motrix
 Architecture: arm64
-Version: 2.7.2
+Version: 2.7.3
 Priority: optional
 Section: default
 Maintainer: Dr_rOot <agalwood.net@gmail.com>
-Installed-Size: 332597
+Installed-Size: 332613
 Provides: motrix-turbo
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
 Conflicts: motrix-turbo
 Replaces: motrix-turbo
-Filename: https://github.com/agalwood/Motrix/releases/download/v2.7.2/Motrix_2.7.2_arm64.deb
-Size: 107828804
-MD5sum: 9726b1c51eda1cfe04b038816b7f1427
-SHA1: 8fc13cb842d021d7d28ee7b59dd385a9df2a3dcd
-SHA256: 4b20423a7ed7a598d3e375f3399a3917b8c6daf80ddc4f1fd7e6ffc6c6aee456
-SHA512: 450474ae7e94f19d3a3536e41f30d7602f15b922f09c205c9ddc838cd9f715b7845172e9765f9211a6b35222fb0b4eec1ced493d8c24db2cecbd64c1f9f0890b
+Filename: https://github.com/agalwood/Motrix/releases/download/v2.7.3/Motrix_2.7.3_arm64.deb
+Size: 107835272
+MD5sum: 4d26308c0a140ebde7e76b852090be06
+SHA1: 26365197a908d788ecd0f454e663310c4661ff47
+SHA256: c19aa9a3b472dd28d34386677f371a8a7f60bc7b1269957d099ac530fcb1673a
+SHA512: e709f2f808b64768eb9d1b0b31e8ca82c29729cd016a4651342f4766b4a10087ce4c0c5f3d77c2fe3b12770f11ed5fdfdd946a5dc77dcf608279c041ce3a1f6a
 Homepage: https://motrix.app
 Description: Full-featured download manager
   Motrix is a full-featured download manager that supports HTTP, FTP, BitTorrent and Magnet downloads.
