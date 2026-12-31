@@ -1,18 +1,18 @@
 Package: sparkle
 Architecture: arm64
-Version: 1.26.11
+Version: 1.26.12
 Priority: optional
 Section: default
 Maintainer: xishang0128 <xishang02@gmail.com>
-Installed-Size: 521414
+Installed-Size: 535344
 Depends: libasound2, libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-arm64.deb
-Size: 164221564
-MD5sum: 950dfcbb54a5d7e42d093f20bedea1da
-SHA1: b163d28eaa5498ed35d08f1afcf208d7495e0802
-SHA256: 04944e48829ad59bb10eb1a339a2a789c3fced8d1afccc407bac7dba11070332
-SHA512: db332d151626c3e7574c61431547db22b3b7c6eb969c0b57bc2a6a5f9b57b60050646dc16ac488a4c65cf7c352ec4969dd3808bc5c8522652a7e382e88f0bc7c
+Filename: https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-linux-1.26.12-arm64.deb
+Size: 168476584
+MD5sum: 92ebfddf009ea1fcfb487fcd7a2ca18c
+SHA1: f808b029db04e6d78d5a78a510b7dc1fdb396e17
+SHA256: 4abf7b6ad8c606e7b56d21fe26c7d2321ed0949bc9840c001f49fe24b45b5765
+SHA512: 9db6367573ff0740ce02595bc785b2c6d01793d9da03d17fd8fc2d095fe5f4b2b1fdbb066308a01f1f5fd2d6358bdaed4def0dc47a42f0b4b02bf5f8e0078483
 Homepage: https://github.com/xishang0128/sparkle
 Description: 
   Sparkle
