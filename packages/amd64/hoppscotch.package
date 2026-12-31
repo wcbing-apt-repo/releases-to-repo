@@ -1,16 +1,16 @@
 Package: hoppscotch
 Architecture: amd64
-Version: 26.11.1
+Version: 26.12.0
 Priority: optional
 Maintainer: CuriousCorrelation
-Installed-Size: 77659
+Installed-Size: 77284
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_linux_x64.deb
-Size: 49679198
-MD5sum: 6b7e447269a77c1d7c58157ac9b4980d
-SHA1: 0acea87564a4f54e37b0279684c6b2d4c58c4ce9
-SHA256: 30edc2d6d152b57e33901ef22fc3e7a35bb57954fdbc04b0515e3874496e41fb
-SHA512: 8567bba9dcc8416a0b2170d9d41229b964fcd3d85d68b987cce45a3799eb719c96095598aa0162934381d356872986bb65be52be4ffca9aeaa2e596cfcc05da7
+Filename: https://github.com/hoppscotch/releases/releases/download/v26.12.0-0/Hoppscotch_linux_x64.deb
+Size: 49553978
+MD5sum: 896723f266de0a7eb5f5e5263dd8c55b
+SHA1: 6a7637199926cbaeccde702d6d741c13bb88e4c3
+SHA256: 12926bf299c262c3b37343b0f14d512fc1514c53d43e1fdd14cc6933e7783496
+SHA512: a211335978f217da7414908633989390059993344199545467a36f94bcfad24a9fce9b1b177494f4f0fb80eb8acd3eb2df10b7fa39baa9f26627cd0a8ebf8cd9
 Description: Desktop App for hoppscotch.io
  (none)
 
