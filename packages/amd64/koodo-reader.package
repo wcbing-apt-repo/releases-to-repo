@@ -1,18 +1,18 @@
 Package: koodo-reader
 Architecture: amd64
-Version: 2.5.1
+Version: 2.5.2
 Priority: optional
 Section: default
 Maintainer: App by Troye <feedback@koodoreader.com>
-Installed-Size: 419720
+Installed-Size: 419923
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: https://github.com/koodo-reader/koodo-reader/releases/download/v2.5.1/Koodo-Reader-2.5.1-amd64.deb
-Size: 114599920
-MD5sum: d06840fd2ec645995b197210ae7cb3a0
-SHA1: a322e1cff05ee3adc414c273e00725ab5c54997b
-SHA256: 3a0930460eb24ac633fc0bd124ec604549c264fe8080d565fad3f4905a27ffce
-SHA512: aa73639cc94a2e815b80f0317a1133e5602815c00329ff9b4e0456a359f79cf0a640ef3336ed4483da449212615cac70254a981f44e2c310b4a46b9fe33c5e54
+Filename: https://github.com/koodo-reader/koodo-reader/releases/download/v2.5.2/Koodo-Reader-2.5.2-amd64.deb
+Size: 114620272
+MD5sum: bd551bf4e9e1dc594c78ec83f1f2c5ab
+SHA1: 3ae87abfeb716d82f0478aa9ff002cb7aff7f995
+SHA256: cd274653b51c9b2a4dba97dbb2e443a31b9dc7dc242acc4ca0f3c2ee007e0d10
+SHA512: 2684aa5952402f4441e37bb6022411569710795a4496ca68cb85952ba02266f80fbf42babed98a4db3f549ebc0fe69a506e3fa5ac8b9543836b7ddaacd0d1f2e
 Homepage: https://github.com/koodo-reader/koodo-reader#readme
 Description: 
   Koodo Reader is a cross-platform ebook reader
