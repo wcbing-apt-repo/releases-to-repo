@@ -1,17 +1,17 @@
 Package: hiddify
 Architecture: amd64
-Version: 6.4.0+60400
+Version: 6.5.0+60500
 Priority: optional
 Essential: no
 Section: x11
 Maintainer: hiddify <linux@hiddify.com>
 Installed-Size: 6604
 Depends: pkexec | policykit-1, libgtk-3-0t64 | libgtk-3-0, libayatana-appindicator3-1, libegl1, libgl1, libgles2
-Filename: https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Debian-x64.deb
-Size: 55910926
-MD5sum: bab19f1477e3745890d4b6db6c9d3b1a
-SHA1: 88fc39ff99d76fbfc41571fd6cbb0415001d2919
-SHA256: 3b0c412422f2bcbf0d4ba1d56b277bbcc9ac5b30cc361ec90871f30f02e69c22
-SHA512: 164e0775720300ac79c4a42ca72e6577e7e73c803674f7941dc2cfca5bddb039afd6ca66cbdd99ab3a8f541430ddd86bb9f977bca16b03dc1a26d86fb657fc73
+Filename: https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Debian-x64.deb
+Size: 56329506
+MD5sum: 3f4c26e811556d960d2e353a25568da7
+SHA1: ac619e7bf3546b2abbc954a6da644506cabee103
+SHA256: 35d4773dd636c2543f777374186fcd5d48d3e83f29c0d82a2bdcd172a6034b8d
+SHA512: 6b86f6a301fc19d760657477a3e99b5eb3d55aafd7b85144306ecd63bb23df0d3d68dd78697c0046ee3a9eb44c4745028ae5416b9cfd3db596ebb16baba6f52d
 Description: Cross Platform Multi Protocol Proxy Frontend.
 
